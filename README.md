@@ -1,5 +1,9 @@
 # Semiconductor Quantum Dot Simulation Project
 
+![Energy levels rise sharply as the dot gets smaller](docs/screenshot.png)
+
+**How quantum is it?** Real physics, in a simple model (the particle in a box).
+
 This project demonstrates a basic simulation of energy levels in quantum dots (QDs) using the particle-in-a-box model.
 
 ## Features
@@ -29,3 +33,18 @@ Aarti Panchal
 B.Tech AIML, PES University
 April 2025
 
+## Why I built it
+
+I wanted to join a quantum lab at college and had nothing to show, so I built this first.
+
+## What I learned
+
+Squeeze an electron into a smaller space and its energy goes up.
+
+## With more time
+
+Compare the model with measured values from published papers.
+
+## Status
+
+Finished. One of seven small projects from April 2025, my second semester. All seven are together in [Quantum.projects](https://github.com/Aarti-panchal01/Quantum.projects).
